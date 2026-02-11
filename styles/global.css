@@ -20,3 +20,9 @@
   --text-span: 600 14px/145% var(--font-family);
   --text: 14px/160% var(--font-family);
 }
+
+body {
+  background-color: var(--bg-color);
+  padding-inline: 32px;
+  padding-top: 20px;
+}

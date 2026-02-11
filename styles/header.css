@@ -1,0 +1,24 @@
+header, div {
+  display: flex;
+  align-items: center;
+}
+
+header {
+  justify-content: space-between;
+}
+
+#menu, #buscar {
+  font: var(--text-md);
+  color: var(--text-color-primary);
+  column-gap: 8px;
+}
+
+#menu img {
+  width: 20px;
+  height: 20px;
+}
+
+h1 {
+  font: var(--text-lg);
+  color: var(--brand-color-light);
+}
