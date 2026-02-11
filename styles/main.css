@@ -1,0 +1,86 @@
+main {
+  margin-top: 40px;
+  display: flex;
+  gap: 16px;
+}
+
+.robotica, .outros {
+  display: grid;
+  gap: 16px;
+}
+
+.robotica {
+  width: 608px;
+  height: 416px;
+  background-image: url(../assets/imagens/bg-Image01.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+}
+
+.robotica div {
+  display: grid;
+  align-content: end;
+  gap: 8px;
+  margin: 24px;
+}
+
+.robotica div p:nth-child(1){
+  background-color: var(--brand-color-dark);
+  color: var(--text-color-primary);
+  font-size: 10px;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 4px;
+  width: 72px;
+  height: 20px;
+}
+
+.robotica div p:nth-child(2){
+  font: var(--text-lg);
+  color: var(--text-color-primary);
+}
+
+.outros div{
+  display: inline-grid;
+  width: 288px;
+  height: 200px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.hologramas {
+  grid-column: 1/2;
+  grid-row: 1/2;
+  background-image: url(../assets/imagens/Image\ 02.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+}
+
+.internet {
+  grid-column: 2/3;
+  background-image: url(../assets/imagens/Image\ 03.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+}
+
+.vestiveis {
+  background-image: url(../assets/imagens/Image\ 04.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+}
+
+.realidade {
+  background-image: url(../assets/imagens/Image\ 05.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+}
+
+.vestiveis p {
+  display: flex;
+  background-color: azure;
+}

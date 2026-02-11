@@ -23,6 +23,10 @@
 
 body {
   background-color: var(--bg-color);
+}
+
+.container {
   padding-inline: 32px;
-  padding-top: 20px;
+  max-width: 1280px;
+  margin-inline: auto;
 }

@@ -5,6 +5,7 @@ header, div {
 
 header {
   justify-content: space-between;
+  padding-block: 20px;
 }
 
 #menu, #buscar {
