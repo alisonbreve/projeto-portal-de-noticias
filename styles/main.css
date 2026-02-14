@@ -41,17 +41,15 @@ main {
   color: var(--text-color-primary);
 }
 
-.outros div{
-  display: inline-grid;
+.outros > div {
   width: 288px;
   height: 200px;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
+  padding: 12px;
 }
 
 .hologramas {
-  grid-column: 1/2;
-  grid-row: 1/2;
+  display: block;
+  align-content: end;
   background-image: url(../assets/imagens/Image\ 02.png);
   background-size: cover;
   background-repeat: no-repeat;
@@ -60,6 +58,8 @@ main {
 
 .internet {
   grid-column: 2/3;
+  display: block;
+  align-content: end;
   background-image: url(../assets/imagens/Image\ 03.png);
   background-size: cover;
   background-repeat: no-repeat;
@@ -67,6 +67,8 @@ main {
 }
 
 .vestiveis {
+  display: block;
+  align-content: end;
   background-image: url(../assets/imagens/Image\ 04.png);
   background-size: cover;
   background-repeat: no-repeat;
@@ -74,13 +76,26 @@ main {
 }
 
 .realidade {
+  display: block;
+  align-content: end;
   background-image: url(../assets/imagens/Image\ 05.png);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 4px;
 }
 
-.vestiveis p {
-  display: flex;
-  background-color: azure;
+.title_tag {
+  background-color: var(--brand-color-dark);
+  color: var(--text-color-primary);
+  font-size: 10px;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  width: max-content;
+}
+
+.text_tag {
+  font: var(--text-sm);
+  color: var(--text-color-primary);
 }
