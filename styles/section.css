@@ -94,3 +94,15 @@
   font: var(--text-sm);
   color: var(--text-color-primary);
 }
+
+footer {
+  margin: 24px;
+  padding-top: 12px;
+  text-align: center;
+  font: var(--text-md);
+  border-top: 1px solid var(--stroke-color);
+}
+
+footer span {
+  font-family: var(--font-dev);
+}
