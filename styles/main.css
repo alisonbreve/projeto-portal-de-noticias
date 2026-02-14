@@ -15,7 +15,19 @@ main {
   background-image: url(../assets/imagens/bg-Image01.png);
   background-size: cover;
   background-repeat: no-repeat;
-  border-radius: 4px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #020617 100%
+      );
+    border-radius: 4px;
+  }
 }
 
 .robotica div {
@@ -54,6 +66,19 @@ main {
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 4px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #020617 100%
+      );
+    border-radius: 4px;
+  }
 }
 
 .internet {
@@ -64,6 +89,19 @@ main {
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 4px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #020617 100%
+      );
+    border-radius: 4px;
+  }
 }
 
 .vestiveis {
@@ -73,6 +111,19 @@ main {
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 4px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #020617 100%
+      );
+    border-radius: 4px;
+  }
 }
 
 .realidade {
@@ -82,6 +133,19 @@ main {
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 4px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #020617 100%
+      );
+    border-radius: 4px;
+  }
 }
 
 .title_tag {
